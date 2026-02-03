@@ -1,6 +1,6 @@
-# UniPortal
+# AssignmentManagement
 
-UniPortal is a full-stack university portal application with a Node.js backend and a frontend application. It provides the foundation for authentication, user management, and portal resources (students, courses, announcements, etc.). This repository is organized to keep backend and frontend code separated for easier development and deployment.
+AssignmentManagement is a full-stack university portal application with a Node.js backend and a frontend application. It provides the foundation for authentication, user management, and portal resources (students, courses, announcements, etc.). This repository is organized to keep backend and frontend code separated for easier development and deployment.
 
 ## Table of Contents
 - [Features](#features)
